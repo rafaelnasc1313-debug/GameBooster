@@ -26,7 +26,7 @@ jobs:
           mkdir -p ~/.android
           test -f ~/.android/debug.keystore || keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
       - run: gradle assembleDebug --no-daemon
-      - run: cp app/build/outputs/apk/debug/app-debug.apk GameBooster.apk
-      - run: gh release create "v${{ github.run_number }}" GameBooster.apk --title "Game Booster v${{ github.run_number }}" --notes "APK de teste"
+      - run: cp app/build/outputs/apk/debug/app-debug.apk WinOnFaith.apk
+      - run: gh release create "wof-v${{ github.run_number }}" --target ${{ github.sha }} --latest=false WinOnFaith.apk --title "Win on Faith v${{ github.run_number }}" --notes "APK de teste"
         env:
           GH_TOKEN: ${{ github.token }}

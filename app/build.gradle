@@ -3,14 +3,14 @@ plugins {
     id 'org.jetbrains.kotlin.android'
 }
 android {
-    namespace 'com.rafael.gamebooster'
+    namespace 'com.rafael.winonfaith'
     compileSdk 34
     defaultConfig {
-        applicationId 'com.rafael.gamebooster'
+        applicationId 'com.rafael.winonfaith'
         minSdk 26
         targetSdk 34
         versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
-        versionName '3.0'
+        versionName '1.0'
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

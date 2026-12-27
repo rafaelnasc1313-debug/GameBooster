@@ -1,4 +1,4 @@
-package com.rafael.gamebooster
+package com.rafael.winonfaith
 
 import android.content.pm.PackageManager
 import rikka.shizuku.Shizuku
