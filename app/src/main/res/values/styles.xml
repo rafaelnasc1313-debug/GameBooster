@@ -1,0 +1,14 @@
+<resources>
+    <style name="Neon" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0F1A</item>
+        <item name="android:statusBarColor">#0B0F1A</item>
+    </style>
+    <style name="Botao">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/botao</item>
+        <item name="android:textColor">#00F5D4</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
