@@ -21,10 +21,23 @@
             android:layout_marginTop="20dp"
             android:textColor="#FFFFFF"
             android:textSize="18sp" />
+        <TextView
+            android:id="@+id/shizuku"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#F72585"
+            android:textSize="16sp" />
+        <Button android:id="@+id/conectar" style="@style/Botao" android:text="Conectar ao Shizuku" />
+        <LinearLayout
+            android:id="@+id/ajustes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
         <Button android:id="@+id/naoPerturbe" style="@style/Botao" android:text="Ligar/desligar Não Perturbe" />
-        <Button android:id="@+id/cache" style="@style/Botao" android:text="Limpar cache do Free Fire MAX" />
+        <Button android:id="@+id/cache" style="@style/Botao" android:text="Abrir configurações do Free Fire MAX" />
         <Button android:id="@+id/armazenamento" style="@style/Botao" android:text="Liberar armazenamento" />
-        <Button android:id="@+id/bateria" style="@style/Botao" android:text="Economia de bateria" />
+        <Button android:id="@+id/bateria" style="@style/Botao" android:text="Configurações de bateria" />
         <Button android:id="@+id/jogar" style="@style/Botao" android:text="JOGAR FREE FIRE MAX" />
     </LinearLayout>
 </ScrollView>
